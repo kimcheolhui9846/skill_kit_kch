@@ -320,6 +320,7 @@ def readme(r: Runner) -> None:
     for args, offline in (
         ("install --agent both", False),
         ("verify --agent both", False),
+        ("install --agent both --profile core,hitl,paper,gamedev", False),
         (f"install --agent both {servers}", True),
         ("verify --agent both", True),
         ("plan --agent claude --manual mobbin", False),

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import shutil
+import tempfile
 from pathlib import Path
 
 import pytest
@@ -16,9 +17,21 @@ def write(root: Path, rel: str, text: str) -> None:
 
 
 @pytest.fixture
-def kit(tmp_path, kit_root):
-    """A copy of the kit with a layered tree to install from."""
-    root = tmp_path / "kit"
+def kit(kit_root):
+    """A copy of the kit with a layered tree to install from.
+
+    The copy lives in a short temporary folder, not under tmp_path: some vendored paths are
+    about 170 characters long, and pytest's per-test folder would push them past the 260
+    characters Windows allows when long paths are not enabled.
+    """
+    base = Path(tempfile.mkdtemp(prefix="k"))
+    try:
+        yield _make_kit(base / "kit", kit_root)
+    finally:
+        shutil.rmtree(base, ignore_errors=True)
+
+
+def _make_kit(root: Path, kit_root: Path) -> Path:
     root.mkdir()
     for rel in ("AGENTS.md", "sources.lock.json", "THIRD_PARTY_NOTICES.md"):
         shutil.copy(kit_root / rel, root / rel)

@@ -6,13 +6,14 @@
 
 ## 1. 스킬 (`catalog/skills.json`)
 
-85개. 출처 `kit`은 이 저장소의 스킬이고, `source:`는 `third_party/`에 고정 커밋으로 들여온 외부 스킬이다(라이선스는 `THIRD_PARTY_NOTICES.md`, 해시는 `sources.lock.json`).
+194개. 출처 `kit`은 이 저장소의 스킬이고, `source:`는 `third_party/`에 고정 커밋으로 들여온 외부 스킬이다(라이선스는 `THIRD_PARTY_NOTICES.md`, 해시는 `sources.lock.json`).
 
 | 스킬 | 출처 | 에이전트 | 팩 | 정책 |
 |---|---|---|---|---|
 | `accessibility` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
 | `add-skill-source` | kit | codex, claude | - | standard |
 | `agents-sdk` | source:cloudflare-skills | codex, claude | cloudflare | standard |
+| `ai-behavior-trees-utility-ai` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `algorithm-optimizer` | kit | codex, claude | core | restricted, standard |
 | `algorithm-options` | kit | codex, claude | core | restricted, standard |
 | `animate` | source:emilkowalski-skills | codex, claude | motion | standard |
@@ -23,19 +24,30 @@
 | `apple-design` | source:emilkowalski-skills | codex, claude | motion | standard |
 | `architecture-decision-records` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
 | `ask-sonner` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `audio-design` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `benchmark` | kit | codex, claude | core | restricted, standard |
+| `bestpaper-writing` | source:bestpaper-writing | codex, claude | paper | standard |
+| `bevy-ecs` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `brainstorming` | source:superpowers-workflow | codex, claude | workflow | standard |
 | `break-ui` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `camera-systems` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `card-game` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `choreograph` | source:emilkowalski-skills | codex, claude | motion | standard |
 | `cloudflare-app-bootstrap` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `cloudflare-one-migrations` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `codebase-explorer` | kit | codex, claude | core | restricted, standard |
+| `compare-research-methods` | source:xingtaxueshu-literature-review-skills | codex, claude | paper | standard |
 | `counterexample-hunter` | kit | codex, claude | core | restricted, standard |
+| `create-game-assets` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `data-quality-validator` | kit | codex, claude | core | standard |
 | `database-migrations` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
+| `decompose-review-modules` | source:xingtaxueshu-literature-review-skills | codex, claude | paper | standard |
+| `defold-core` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `design-review` | kit | codex, claude | core | restricted, standard |
+| `dialogue-systems` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `domain-modeling` | source:mattpocock-skills | codex, claude | planning-extras | standard |
 | `durable-objects` | source:cloudflare-skills | codex, claude | cloudflare | standard |
+| `ebitengine-game` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `emil-design-eng` | source:emil-design-eng | codex, claude | web, fullstack | standard |
 | `error-handling` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
 | `executing-plans` | source:superpowers-workflow | codex, claude | workflow | standard |
@@ -43,52 +55,149 @@
 | `exploratory-data-analysis` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
 | `find-animation-opportunities` | source:emilkowalski-skills | codex, claude | motion | standard |
 | `finishing-a-development-branch` | source:superpowers-workflow | codex, claude | workflow | standard |
+| `fps-shooter` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `frameworks-on-cloudflare` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `frontend-design` | source:anthropics-frontend-design | codex, claude | web, fullstack | standard |
+| `game-ai` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-docs` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-engagement-ideas` | source:playgama-gamedev-skills | codex, claude | gamedev | standard |
+| `game-feel` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-jam` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-loop` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-ui-ux` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `game-visuals` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-2d-movement` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-3d-essentials` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-animation` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-audio` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-csharp` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-export` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-gdscript` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-gdscript-headless-testing` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-multiplayer` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-nodes-scenes` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-physics` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-resources` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-shaders` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-signals-groups` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-tilemap` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `godot-ui-control` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `grounded-answer` | kit | codex, claude | core | standard |
 | `handoff` | source:mattpocock-skills | codex, claude | planning-extras | standard |
 | `implementation-review` | kit | codex, claude | core | restricted, standard |
 | `improve-animations` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `input-systems` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `itch-publish` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `k2` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `karpathy-guidelines` | source:karpathy-guidelines | codex, claude | core | standard |
 | `launch-compliance-check` | kit | codex, claude | web, fullstack, launch | standard |
+| `level-design` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `locate-review-research-gap` | source:xingtaxueshu-literature-review-skills | codex, claude | paper | standard |
+| `love2d-core` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `map-literature-contradictions` | source:xingtaxueshu-literature-review-skills | codex, claude | paper | standard |
 | `mobile-native` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `nature-citation` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-data` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-experiment-log` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-literature-pipeline` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-paper-xray` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-paper2ppt` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-paper2word` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-polishing` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-reader` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-ref-verifier` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-response` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-reviewer` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-rockmech` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-shared` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-social-science` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-statistics` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `nature-writing` | source:yuan1z0825-nature-skills | codex, claude | paper | standard |
+| `open-skydive` | source:open-skydive | codex, claude | desktop | standard |
+| `performance-optimization` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `phaser-arcade-physics` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `phaser-core` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `physics-tuning` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `pick-ui-library` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `pixijs-rendering` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `platformer` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `ponytail` | source:dietrichgebert-ponytail | codex, claude | lean | standard |
 | `ponytail-audit` | source:dietrichgebert-ponytail | codex, claude | lean | standard |
 | `ponytail-debt` | source:dietrichgebert-ponytail | codex, claude | lean | standard |
 | `ponytail-gain` | source:dietrichgebert-ponytail | codex, claude | lean | standard |
 | `ponytail-review` | source:dietrichgebert-ponytail | codex, claude | lean | standard |
+| `procedural-gen` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `prototype` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `prototype-fast` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `puzzle` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `pygame-core` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `python-testing` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
 | `pytorch-lightning` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
 | `receiving-code-review` | source:superpowers-core | codex, claude | core | standard |
+| `refine-literature-question` | source:xingtaxueshu-literature-review-skills | codex, claude | paper | standard |
 | `regex-vs-llm-structured-text` | source:affaan-m-ecc | codex, claude | eng-patterns | standard |
 | `remove-animations` | source:emilkowalski-skills | codex, claude | motion | standard |
 | `requesting-code-review` | source:superpowers-core | codex, claude | core | standard |
 | `review-animations` | source:emilkowalski-skills | codex, claude | motion | standard |
+| `roblox-characters` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-datastores` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-luau` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-networking` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-physics` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-simulator-economy` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-studio-workflow` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roblox-ui` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `roguelike` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `rpg` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `sandbox-migrate-to-next` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `sandbox-next` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `sandbox-stable` | source:cloudflare-skills | codex, claude | cloudflare | standard |
+| `save-systems` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `scientific-critical-thinking` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
 | `scikit-learn` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
 | `session-recovery` | kit | codex, claude | core | standard |
+| `shader-programming` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `skill-inspector` | source:skill-inspector | codex, claude | skill-tooling | standard |
 | `skillevaluator` | source:skillevaluator | codex, claude | skill-tooling | standard |
 | `statistical-analysis` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
 | `statistical-power` | source:k-dense-ai-scientific-agent-skills | codex, claude | research | standard |
+| `steam-publish` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `subagent-driven-development` | source:superpowers-workflow | codex, claude | workflow | standard |
 | `submission-validator` | kit | codex, claude | core | restricted |
+| `survival-crafting` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `systematic-debugging` | kit | codex, claude | core | restricted |
 | `systematic-debugging` | source:superpowers-core | codex, claude | core | standard |
 | `task-approval` | kit | codex, claude | core | standard |
 | `task-router` | kit | codex, claude | core | restricted, standard |
 | `tdd-automator` | kit | codex, claude | core | restricted |
 | `test-driven-development` | source:superpowers-core | codex, claude | core | standard |
+| `threejs-gltf-loading` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `threejs-materials-lighting` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `threejs-scene-setup` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `to-spec` | source:mattpocock-skills | codex, claude | planning-extras | standard |
+| `tower-defense` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-animation` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-build-pipeline` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-build-size` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-csharp-scripting` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-input-system` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-navmesh` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-physics` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-scriptableobjects` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unity-tilemap-2d` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-behavior-trees` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-blueprints` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-cpp-gameplay` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-enhanced-input` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-niagara` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
+| `unreal-packaging` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `using-git-worktrees` | source:superpowers-workflow | codex, claude | workflow | standard |
 | `verification-before-completion` | source:superpowers-core | codex, claude | core | standard |
+| `visual-novel` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `web-design-guidelines` | kit | codex, claude | web, fullstack | standard |
+| `web-game-assets` | source:playgama-gamedev-skills | codex, claude | gamedev | standard |
+| `web-game-performance` | source:playgama-gamedev-skills | codex, claude | gamedev | standard |
+| `web-game-playtest` | source:gamedev-skills-awesome-gamedev-agent-skills | codex, claude | gamedev | standard |
 | `workers-best-practices` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `workers-development` | source:cloudflare-skills | codex, claude | cloudflare | standard |
 | `workers-profiling` | source:cloudflare-skills | codex, claude | cloudflare | standard |
@@ -118,6 +227,9 @@
 | `core,motion` | 11 | 34 |
 | `core,planning-extras` | 11 | 21 |
 | `core,skill-tooling` | 11 | 20 |
+| `core,paper` | 11 | 41 |
+| `core,gamedev` | 11 | 103 |
+| `core,desktop` | 11 | 19 |
 
 목록:
 
@@ -153,6 +265,12 @@
 - `core,planning-extras` / standard: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, data-quality-validator, design-review, domain-modeling, grounded-answer, handoff, implementation-review, karpathy-guidelines, receiving-code-review, requesting-code-review, session-recovery, systematic-debugging, task-approval, task-router, test-driven-development, to-spec, verification-before-completion
 - `core,skill-tooling` / restricted: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, design-review, implementation-review, submission-validator, systematic-debugging, task-router, tdd-automator
 - `core,skill-tooling` / standard: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, data-quality-validator, design-review, grounded-answer, implementation-review, karpathy-guidelines, receiving-code-review, requesting-code-review, session-recovery, skill-inspector, skillevaluator, systematic-debugging, task-approval, task-router, test-driven-development, verification-before-completion
+- `core,paper` / restricted: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, design-review, implementation-review, submission-validator, systematic-debugging, task-router, tdd-automator
+- `core,paper` / standard: algorithm-optimizer, algorithm-options, benchmark, bestpaper-writing, codebase-explorer, compare-research-methods, counterexample-hunter, data-quality-validator, decompose-review-modules, design-review, grounded-answer, implementation-review, karpathy-guidelines, locate-review-research-gap, map-literature-contradictions, nature-citation, nature-data, nature-experiment-log, nature-literature-pipeline, nature-paper-xray, nature-paper2ppt, nature-paper2word, nature-polishing, nature-reader, nature-ref-verifier, nature-response, nature-reviewer, nature-rockmech, nature-shared, nature-social-science, nature-statistics, nature-writing, receiving-code-review, refine-literature-question, requesting-code-review, session-recovery, systematic-debugging, task-approval, task-router, test-driven-development, verification-before-completion
+- `core,gamedev` / restricted: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, design-review, implementation-review, submission-validator, systematic-debugging, task-router, tdd-automator
+- `core,gamedev` / standard: ai-behavior-trees-utility-ai, algorithm-optimizer, algorithm-options, audio-design, benchmark, bevy-ecs, camera-systems, card-game, codebase-explorer, counterexample-hunter, create-game-assets, data-quality-validator, defold-core, design-review, dialogue-systems, ebitengine-game, fps-shooter, game-ai, game-docs, game-engagement-ideas, game-feel, game-jam, game-loop, game-ui-ux, game-visuals, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-gdscript-headless-testing, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, grounded-answer, implementation-review, input-systems, itch-publish, karpathy-guidelines, level-design, love2d-core, performance-optimization, phaser-arcade-physics, phaser-core, physics-tuning, pixijs-rendering, platformer, procedural-gen, prototype-fast, puzzle, pygame-core, receiving-code-review, requesting-code-review, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, roguelike, rpg, save-systems, session-recovery, shader-programming, steam-publish, survival-crafting, systematic-debugging, task-approval, task-router, test-driven-development, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, tower-defense, unity-animation, unity-build-pipeline, unity-build-size, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, verification-before-completion, visual-novel, web-game-assets, web-game-performance, web-game-playtest
+- `core,desktop` / restricted: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, design-review, implementation-review, submission-validator, systematic-debugging, task-router, tdd-automator
+- `core,desktop` / standard: algorithm-optimizer, algorithm-options, benchmark, codebase-explorer, counterexample-hunter, data-quality-validator, design-review, grounded-answer, implementation-review, karpathy-guidelines, open-skydive, receiving-code-review, requesting-code-review, session-recovery, systematic-debugging, task-approval, task-router, test-driven-development, verification-before-completion
 
 ## 3. MCP 서버 (`catalog/mcp.json`)
 

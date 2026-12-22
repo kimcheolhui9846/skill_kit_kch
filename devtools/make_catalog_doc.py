@@ -32,6 +32,9 @@ PACK_COMBOS = (
     "core,motion",
     "core,planning-extras",
     "core,skill-tooling",
+    "core,paper",
+    "core,gamedev",
+    "core,desktop",
 )
 POLICIES = ("restricted", "standard")
 HOME_VARS = ("HOME", "USERPROFILE", "CODEX_HOME", "CLAUDE_CONFIG_DIR")

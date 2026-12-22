@@ -31,6 +31,14 @@ python ../skill_kit_kch/run_kit.py verify --agent both
 
 `Status: READY`를 확인하고 같은 프로젝트에서 에이전트를 다시 열어 `/skills`를 확인하세요.
 
+**학술 논문·게임 개발 스킬 추가하기.** 같은 프로젝트 루트에서 아래 한 줄을 실행합니다. 이미 설치한 스킬은 그대로 두고 논문 스킬 23개와 게임 개발 스킬 85개만 더합니다. 다시 실행해도 같은 결과가 나옵니다. 앞에 붙은 `core,hitl`은 기본 설치 구성입니다. 아래 3절에서 MCP를 등록한 프로젝트라면 그때 쓴 `--mcp` 옵션도 함께 붙이세요. 데스크톱 화면 관찰 스킬(`open-skydive`)이 필요하면 `--profile`에 `,desktop`을 더하세요.
+
+```bash
+python ../skill_kit_kch/run_kit.py install --agent both --profile core,hitl,paper,gamedev
+```
+
+Windows에서는 키트와 프로젝트를 둔 부모 폴더의 경로를 70자 이내로 두세요. 일부 논문 스킬은 파일 경로가 길어서, 부모 폴더가 깊으면 Windows의 기본 경로 제한인 260자를 넘습니다.
+
 ## 3. 프로젝트에서 MCP 사용하기
 
 위의 기본 스킬 설치에는 MCP가 포함되지 않습니다. 아래에서 필요한 서버를 고르세요. 버전과 파일·네트워크 접근 범위는 [상세 카탈로그](docs/CATALOG.md)에 있습니다.

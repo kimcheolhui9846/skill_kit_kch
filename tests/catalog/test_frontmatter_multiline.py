@@ -188,6 +188,7 @@ def test_no_existing_skill_changes_meaning(kit_root):
     paths = _all_skill_files(kit_root)
     assert len(paths) > 50
     compared = 0
+    refused = []
     for path in paths:
         text = path.read_text(encoding="utf-8")
         for old, new in (
@@ -196,14 +197,23 @@ def test_no_existing_skill_changes_meaning(kit_root):
         ):
             try:
                 before = old(text)
-            except ValueError:
-                continue  # the old parser refused it; nothing could rely on its meaning
+            except ValueError as exc:
+                # the old parser refused it; nothing could rely on its meaning
+                refused.append((path.relative_to(kit_root).as_posix(), str(exc)))
+                continue
             after = new(text)
             where = path.relative_to(kit_root).as_posix()
             assert after.get("name") == before.get("name"), where
             assert after.get("description") == before.get("description"), where
             assert after == before, where
             compared += 1
-    # nearly all were readable before; the 5 ponytail SKILL.md files (lean pack, 2026-11-08)
-    # use '>' blocks that both old parsers refused
-    assert compared >= 2 * len(paths) - 5 - 2 * 5
+    # The old parsers read one line per key. They refused only frontmatter whose value goes on
+    # over indented lines ('>' or '|' blocks, folded descriptions, YAML lists): the ponytail
+    # lean pack (2026-11-08), an oh-my-codex list, and most of the gamedev and a few paper
+    # pack skills (2026-12-22). Any other refusal is a new kind of file and needs a look.
+    assert compared + len(refused) == 2 * len(paths)
+    other = [
+        (where, why) for where, why in refused if not why.startswith("bad frontmatter line: '  ")
+    ]
+    other = [(w, y) for w, y in other if not y.startswith('bad frontmatter line: "  ')]
+    assert other == []
