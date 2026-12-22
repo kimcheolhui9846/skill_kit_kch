@@ -208,3 +208,63 @@ All off by default; the kit writes a pinned entry only after `--mcp NAME` / `--p
 - Used verbatim: `skills/skill-inspector`
 - Added by `kit source add` (2026-11-17).
 <!-- kit-source:end skill-inspector -->
+
+<!-- kit-source:begin bestpaper-writing -->
+### gulucaptain/Best-Paper-Writing-Skill — bestpaper-writing
+
+- Repository: https://github.com/gulucaptain/Best-Paper-Writing-Skill
+- Commit: f10ba78efb1f9b6c79799acd884e73ef4d4e1145
+- License: CC-BY-4.0, in `third_party/gulucaptain-Best-Paper-Writing-Skill/LICENSE` (installed with the skill)
+- Used verbatim: `skills/bestpaper-writing`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end bestpaper-writing -->
+
+<!-- kit-source:begin xingtaxueshu-literature-review-skills -->
+### xingtaxueshu/literature-review-skills — compare-research-methods, decompose-review-modules, locate-review-research-gap, map-literature-contradictions, refine-literature-question
+
+- Repository: https://github.com/xingtaxueshu/literature-review-skills
+- Commit: 5f6498d67a1a3642eafa4bb7c0a693e833d1aedb
+- License: MIT, in `third_party/xingtaxueshu-literature-review-skills/LICENSE` (installed with the skill)
+- Used verbatim: `skills/compare-research-methods`, `skills/decompose-review-modules`, `skills/locate-review-research-gap`, `skills/map-literature-contradictions`, `skills/refine-literature-question`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end xingtaxueshu-literature-review-skills -->
+
+<!-- kit-source:begin playgama-gamedev-skills -->
+### Playgama/gamedev-skills — game-engagement-ideas, web-game-assets, web-game-performance
+
+- Repository: https://github.com/Playgama/gamedev-skills
+- Commit: 1fbad7dfbfb4362ffb68b1a789c5e796753bb672
+- License: Apache-2.0, in `third_party/Playgama-gamedev-skills/LICENSE` (installed with the skill)
+- Used verbatim: `skills/game-engagement-ideas`, `skills/web-game-assets`, `skills/web-game-performance`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end playgama-gamedev-skills -->
+
+<!-- kit-source:begin open-skydive -->
+### Valen-Team/open-skydive — open-skydive
+
+- Repository: https://github.com/Valen-Team/open-skydive
+- Commit: c026bbb09c38da9d01f240e2e7a848dfa2f9f27c
+- License: Apache-2.0, in `third_party/Valen-Team-open-skydive/LICENSE` (installed with the skill)
+- Used verbatim: `skills/open-skydive`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end open-skydive -->
+
+<!-- kit-source:begin yuan1z0825-nature-skills -->
+### Yuan1z0825/nature-skills — nature-citation, nature-data, nature-experiment-log, nature-literature-pipeline, nature-paper-xray, nature-paper2ppt, nature-paper2word, nature-polishing, nature-reader, nature-ref-verifier, nature-response, nature-reviewer, nature-rockmech, nature-shared, nature-social-science, nature-statistics, nature-writing
+
+- Repository: https://github.com/Yuan1z0825/nature-skills
+- Commit: bbfb140bf5ce6172eac39a92f705cd187d0402bf
+- License: Apache-2.0, in `third_party/Yuan1z0825-nature-skills/LICENSE` (installed with the skill)
+- Used verbatim: `skills/nature-citation`, `skills/nature-data`, `skills/nature-experiment-log`, `skills/nature-literature-pipeline`, `skills/nature-paper-xray`, `skills/nature-paper2ppt`, `skills/nature-paper2word`, `skills/nature-polishing`, `skills/nature-reader`, `skills/nature-ref-verifier`, `skills/nature-response`, `skills/nature-reviewer`, `skills/nature-rockmech`, `skills/nature-shared`, `skills/nature-social-science`, `skills/nature-statistics`, `skills/nature-writing`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end yuan1z0825-nature-skills -->
+
+<!-- kit-source:begin gamedev-skills-awesome-gamedev-agent-skills -->
+### gamedev-skills/awesome-gamedev-agent-skills — ai-behavior-trees-utility-ai, audio-design, camera-systems, create-game-assets, dialogue-systems, game-ai, game-feel, game-ui-ux, game-visuals, input-systems, level-design, performance-optimization, physics-tuning, procedural-gen, save-systems, shader-programming, ebitengine-game, card-game, fps-shooter, platformer, puzzle, roguelike, rpg, survival-crafting, tower-defense, visual-novel, godot-2d-movement, godot-3d-essentials, godot-animation, godot-audio, godot-csharp, godot-export, godot-gdscript, godot-gdscript-headless-testing, godot-multiplayer, godot-nodes-scenes, godot-physics, godot-resources, godot-shaders, godot-signals-groups, godot-tilemap, godot-ui-control, bevy-ecs, defold-core, love2d-core, pygame-core, roblox-characters, roblox-datastores, roblox-luau, roblox-networking, roblox-physics, roblox-simulator-economy, roblox-studio-workflow, roblox-ui, unity-animation, unity-build-pipeline, unity-build-size, unity-csharp-scripting, unity-input-system, unity-navmesh, unity-physics, unity-scriptableobjects, unity-tilemap-2d, unreal-behavior-trees, unreal-blueprints, unreal-cpp-gameplay, unreal-enhanced-input, unreal-niagara, unreal-packaging, phaser-arcade-physics, phaser-core, pixijs-rendering, threejs-gltf-loading, threejs-materials-lighting, threejs-scene-setup, web-game-playtest, game-docs, game-jam, game-loop, itch-publish, prototype-fast, steam-publish
+
+- Repository: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
+- Commit: 2edd54a2af7234030770e862b155057df79988be
+- License: Apache-2.0, in `third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE` (installed with the skill)
+- Used verbatim: `skills/disciplines/ai-behavior-trees-utility-ai`, `skills/disciplines/audio-design`, `skills/disciplines/camera-systems`, `skills/disciplines/create-game-assets`, `skills/disciplines/dialogue-systems`, `skills/disciplines/game-ai`, `skills/disciplines/game-feel`, `skills/disciplines/game-ui-ux`, `skills/disciplines/game-visuals`, `skills/disciplines/input-systems`, `skills/disciplines/level-design`, `skills/disciplines/performance-optimization`, `skills/disciplines/physics-tuning`, `skills/disciplines/procedural-gen`, `skills/disciplines/save-systems`, `skills/disciplines/shader-programming`, `skills/ebitengine/ebitengine-game`, `skills/genres/card-game`, `skills/genres/fps-shooter`, `skills/genres/platformer`, `skills/genres/puzzle`, `skills/genres/roguelike`, `skills/genres/rpg`, `skills/genres/survival-crafting`, `skills/genres/tower-defense`, `skills/genres/visual-novel`, `skills/godot/godot-2d-movement`, `skills/godot/godot-3d-essentials`, `skills/godot/godot-animation`, `skills/godot/godot-audio`, `skills/godot/godot-csharp`, `skills/godot/godot-export`, `skills/godot/godot-gdscript`, `skills/godot/godot-gdscript-headless-testing`, `skills/godot/godot-multiplayer`, `skills/godot/godot-nodes-scenes`, `skills/godot/godot-physics`, `skills/godot/godot-resources`, `skills/godot/godot-shaders`, `skills/godot/godot-signals-groups`, `skills/godot/godot-tilemap`, `skills/godot/godot-ui-control`, `skills/other-engines/bevy-ecs`, `skills/other-engines/defold-core`, `skills/other-engines/love2d-core`, `skills/other-engines/pygame-core`, `skills/other-engines/roblox-characters`, `skills/other-engines/roblox-datastores`, `skills/other-engines/roblox-luau`, `skills/other-engines/roblox-networking`, `skills/other-engines/roblox-physics`, `skills/other-engines/roblox-simulator-economy`, `skills/other-engines/roblox-studio-workflow`, `skills/other-engines/roblox-ui`, `skills/unity/unity-animation`, `skills/unity/unity-build-pipeline`, `skills/unity/unity-build-size`, `skills/unity/unity-csharp-scripting`, `skills/unity/unity-input-system`, `skills/unity/unity-navmesh`, `skills/unity/unity-physics`, `skills/unity/unity-scriptableobjects`, `skills/unity/unity-tilemap-2d`, `skills/unreal/unreal-behavior-trees`, `skills/unreal/unreal-blueprints`, `skills/unreal/unreal-cpp-gameplay`, `skills/unreal/unreal-enhanced-input`, `skills/unreal/unreal-niagara`, `skills/unreal/unreal-packaging`, `skills/web-engines/phaser-arcade-physics`, `skills/web-engines/phaser-core`, `skills/web-engines/pixijs-rendering`, `skills/web-engines/threejs-gltf-loading`, `skills/web-engines/threejs-materials-lighting`, `skills/web-engines/threejs-scene-setup`, `skills/web-engines/web-game-playtest`, `skills/workflows/game-docs`, `skills/workflows/game-jam`, `skills/workflows/game-loop`, `skills/workflows/itch-publish`, `skills/workflows/prototype-fast`, `skills/workflows/steam-publish`
+- Added by `kit source add` (2026-12-22).
+<!-- kit-source:end gamedev-skills-awesome-gamedev-agent-skills -->

@@ -60,6 +60,48 @@ AGENT_WARNINGS = {
     ("claude", "handoff"): _codex_only("handoff"),
 }
 
+# paper and gamedev packs (2026-12-22): upstream agents/openai.yaml files, kept verbatim
+CODEX_ONLY_FILES = (
+    "bestpaper-writing",
+    "compare-research-methods",
+    "create-game-assets",
+    "decompose-review-modules",
+    "defold-core",
+    "ebitengine-game",
+    "game-docs",
+    "game-loop",
+    "game-visuals",
+    "locate-review-research-gap",
+    "map-literature-contradictions",
+    "nature-citation",
+    "nature-data",
+    "nature-experiment-log",
+    "nature-literature-pipeline",
+    "nature-paper-xray",
+    "nature-paper2ppt",
+    "nature-paper2word",
+    "nature-polishing",
+    "nature-reader",
+    "nature-ref-verifier",
+    "nature-response",
+    "nature-reviewer",
+    "nature-rockmech",
+    "nature-shared",
+    "nature-social-science",
+    "nature-statistics",
+    "nature-writing",
+    "refine-literature-question",
+    "roblox-characters",
+    "roblox-networking",
+    "roblox-physics",
+    "roblox-simulator-economy",
+    "roblox-studio-workflow",
+    "roblox-ui",
+    "unity-build-size",
+    "web-game-playtest",
+)
+AGENT_WARNINGS.update({("claude", n): _codex_only(n) for n in CODEX_ONLY_FILES})
+
 
 @pytest.mark.parametrize("agent", ["codex", "claude"])
 @pytest.mark.parametrize("policy", ["restricted", "standard"])
@@ -77,8 +119,9 @@ def test_every_catalog_skill_is_clean(kit_root, agent, policy):
     # standard: +7 research pack (U-40), +task-approval (P5-T2), +launch-compliance-check,
     # +44 opt-in pack skills (2026-11-08: eng-patterns 7, lean 5, cloudflare 13, motion 16,
     # planning-extras 3), +2 skill tooling (2026-11-17: skillevaluator, skill-inspector),
-    # +grounded-answer (2026-11-17)
-    assert checked == {"restricted": 11, "standard": 82}[policy]
+    # +grounded-answer (2026-11-17), +109 opt-in pack skills (2026-12-22: paper 23,
+    # gamedev 85, desktop 1)
+    assert checked == {"restricted": 11, "standard": 191}[policy]
 
 
 # ---------------------------------------------------------------- spec rules (both agents)

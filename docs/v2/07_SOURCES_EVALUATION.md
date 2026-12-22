@@ -431,3 +431,11 @@
 | 2026-11-17 | remove | `skill-inspector` | NVIDIA/SkillSpector@a09091e0ebf6 | Apache-2.0 | vendored-verbatim | full | — |
 | 2026-11-17 | add | `skillevaluator` | NVIDIA/SkillEvaluator@64b237f01726 | Apache-2.0 | vendored-verbatim | skill-tooling | — |
 | 2026-11-17 | add | `skill-inspector` | NVIDIA/SkillSpector@a09091e0ebf6 | Apache-2.0 | vendored-verbatim | skill-tooling | — |
+| 2026-12-22 | add | `bestpaper-writing` | gulucaptain/Best-Paper-Writing-Skill@f10ba78efb1f | CC-BY-4.0 | vendored-verbatim | paper | — |
+| 2026-12-22 | add | `xingtaxueshu-literature-review-skills` | xingtaxueshu/literature-review-skills@5f6498d67a1a | MIT | vendored-verbatim | paper | — |
+| 2026-12-22 | add | `gamedev-skills-awesome-gamedev-agent-skills` | gamedev-skills/awesome-gamedev-agent-skills@2edd54a2af72 | Apache-2.0 | vendored-verbatim | gamedev | — |
+| 2026-12-22 | add | `playgama-gamedev-skills` | Playgama/gamedev-skills@1fbad7dfbfb4 | Apache-2.0 | vendored-verbatim | gamedev | — |
+| 2026-12-22 | add | `open-skydive` | Valen-Team/open-skydive@c026bbb09c38 | Apache-2.0 | vendored-verbatim | desktop | — |
+| 2026-12-22 | add | `yuan1z0825-nature-skills` | Yuan1z0825/nature-skills@bbfb140bf5ce | Apache-2.0 | vendored-verbatim | paper | — |
+| 2026-12-22 | remove | `gamedev-skills-awesome-gamedev-agent-skills` | gamedev-skills/awesome-gamedev-agent-skills@2edd54a2af72 | Apache-2.0 | vendored-verbatim | gamedev | — |
+| 2026-12-22 | add | `gamedev-skills-awesome-gamedev-agent-skills` | gamedev-skills/awesome-gamedev-agent-skills@2edd54a2af72 | Apache-2.0 | vendored-verbatim | gamedev | — |

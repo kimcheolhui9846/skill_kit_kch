@@ -49,10 +49,16 @@ def test_path_escape_on_log_is_ignored(run_kit, monkeypatch):
     assert code == 0
 
 
-def test_malformed_profile_json_exits_2(workspace, tmp_path, kit_root):
+def test_malformed_profile_json_exits_2(workspace, kit_root, request):
     import shutil
+    import tempfile
+    from pathlib import Path
 
-    root = tmp_path / "kit"
+    # A short folder: vendored paths of about 170 characters would pass Windows' 260 limit
+    # under tmp_path (see tests/catalog/kit_fixture.py).
+    base = Path(tempfile.mkdtemp(prefix="k"))
+    request.addfinalizer(lambda: shutil.rmtree(base, ignore_errors=True))
+    root = base / "kit"
     ignore = shutil.ignore_patterns(".git", ".kit", ".venv", "__pycache__")
     shutil.copytree(kit_root, root, ignore=ignore)
     (root / "profiles" / "core.json").write_text("{not json", encoding="utf-8")

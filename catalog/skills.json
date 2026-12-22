@@ -1523,6 +1523,1974 @@
       "include": {
         "LICENSE": "third_party/NVIDIA-SkillSpector/LICENSE"
       }
+    },
+    {
+      "name": "bestpaper-writing",
+      "location": "third_party/gulucaptain-Best-Paper-Writing-Skill/skills/bestpaper-writing",
+      "origin": "source:bestpaper-writing",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gulucaptain-Best-Paper-Writing-Skill/LICENSE"
+      }
+    },
+    {
+      "name": "compare-research-methods",
+      "location": "third_party/xingtaxueshu-literature-review-skills/skills/compare-research-methods",
+      "origin": "source:xingtaxueshu-literature-review-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/xingtaxueshu-literature-review-skills/LICENSE"
+      }
+    },
+    {
+      "name": "decompose-review-modules",
+      "location": "third_party/xingtaxueshu-literature-review-skills/skills/decompose-review-modules",
+      "origin": "source:xingtaxueshu-literature-review-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/xingtaxueshu-literature-review-skills/LICENSE"
+      }
+    },
+    {
+      "name": "locate-review-research-gap",
+      "location": "third_party/xingtaxueshu-literature-review-skills/skills/locate-review-research-gap",
+      "origin": "source:xingtaxueshu-literature-review-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/xingtaxueshu-literature-review-skills/LICENSE"
+      }
+    },
+    {
+      "name": "map-literature-contradictions",
+      "location": "third_party/xingtaxueshu-literature-review-skills/skills/map-literature-contradictions",
+      "origin": "source:xingtaxueshu-literature-review-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/xingtaxueshu-literature-review-skills/LICENSE"
+      }
+    },
+    {
+      "name": "refine-literature-question",
+      "location": "third_party/xingtaxueshu-literature-review-skills/skills/refine-literature-question",
+      "origin": "source:xingtaxueshu-literature-review-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/xingtaxueshu-literature-review-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-engagement-ideas",
+      "location": "third_party/Playgama-gamedev-skills/skills/game-engagement-ideas",
+      "origin": "source:playgama-gamedev-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Playgama-gamedev-skills/LICENSE"
+      }
+    },
+    {
+      "name": "web-game-assets",
+      "location": "third_party/Playgama-gamedev-skills/skills/web-game-assets",
+      "origin": "source:playgama-gamedev-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Playgama-gamedev-skills/LICENSE"
+      }
+    },
+    {
+      "name": "web-game-performance",
+      "location": "third_party/Playgama-gamedev-skills/skills/web-game-performance",
+      "origin": "source:playgama-gamedev-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Playgama-gamedev-skills/LICENSE"
+      }
+    },
+    {
+      "name": "open-skydive",
+      "location": "third_party/Valen-Team-open-skydive/skills/open-skydive",
+      "origin": "source:open-skydive",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "desktop"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Valen-Team-open-skydive/LICENSE"
+      }
+    },
+    {
+      "name": "nature-citation",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-citation",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-data",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-data",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-experiment-log",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-experiment-log",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-literature-pipeline",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-literature-pipeline",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-paper-xray",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-paper-xray",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-paper2ppt",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-paper2ppt",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-paper2word",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-paper2word",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-polishing",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-polishing",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-reader",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-reader",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-ref-verifier",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-ref-verifier",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-response",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-response",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-reviewer",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-reviewer",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      },
+      "requires": [
+        "nature-shared"
+      ]
+    },
+    {
+      "name": "nature-rockmech",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-rockmech",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-shared",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-shared",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-social-science",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-social-science",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "nature-statistics",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-statistics",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      },
+      "requires": [
+        "nature-shared"
+      ]
+    },
+    {
+      "name": "nature-writing",
+      "location": "third_party/Yuan1z0825-nature-skills/skills/nature-writing",
+      "origin": "source:yuan1z0825-nature-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "paper"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/Yuan1z0825-nature-skills/LICENSE"
+      }
+    },
+    {
+      "name": "ai-behavior-trees-utility-ai",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/ai-behavior-trees-utility-ai",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "audio-design",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/audio-design",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "camera-systems",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/camera-systems",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "create-game-assets",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/create-game-assets",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "dialogue-systems",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/dialogue-systems",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-ai",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ai",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-feel",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-feel",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-ui-ux",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-ui-ux",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-visuals",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/game-visuals",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "input-systems",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/input-systems",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "level-design",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/level-design",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "performance-optimization",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/performance-optimization",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "physics-tuning",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/physics-tuning",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "procedural-gen",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/procedural-gen",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "save-systems",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/save-systems",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "shader-programming",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/disciplines/shader-programming",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "ebitengine-game",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/ebitengine/ebitengine-game",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "card-game",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/card-game",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "fps-shooter",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/fps-shooter",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "platformer",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/platformer",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "puzzle",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/puzzle",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roguelike",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/roguelike",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "rpg",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/rpg",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "survival-crafting",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/survival-crafting",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "tower-defense",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/tower-defense",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "visual-novel",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/genres/visual-novel",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-2d-movement",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-2d-movement",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-3d-essentials",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-3d-essentials",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-animation",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-animation",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-audio",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-audio",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-csharp",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-csharp",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-export",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-export",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-gdscript",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-gdscript",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-gdscript-headless-testing",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-gdscript-headless-testing",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-multiplayer",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-multiplayer",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-nodes-scenes",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-nodes-scenes",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-physics",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-physics",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-resources",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-resources",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-shaders",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-shaders",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-signals-groups",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-signals-groups",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-tilemap",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-tilemap",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "godot-ui-control",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/godot/godot-ui-control",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "bevy-ecs",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/bevy-ecs",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "defold-core",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/defold-core",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "love2d-core",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/love2d-core",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "pygame-core",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/pygame-core",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-characters",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-characters",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-datastores",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-datastores",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-luau",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-luau",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-networking",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-networking",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-physics",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-physics",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-simulator-economy",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-simulator-economy",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-studio-workflow",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-studio-workflow",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "roblox-ui",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/other-engines/roblox-ui",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-animation",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-animation",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-build-pipeline",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-build-pipeline",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-build-size",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-build-size",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-csharp-scripting",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-csharp-scripting",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-input-system",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-input-system",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-navmesh",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-navmesh",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-physics",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-physics",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-scriptableobjects",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-scriptableobjects",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unity-tilemap-2d",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unity/unity-tilemap-2d",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-behavior-trees",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-behavior-trees",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-blueprints",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-blueprints",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-cpp-gameplay",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-cpp-gameplay",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-enhanced-input",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-enhanced-input",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-niagara",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-niagara",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "unreal-packaging",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/unreal/unreal-packaging",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "phaser-arcade-physics",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/phaser-arcade-physics",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "phaser-core",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/phaser-core",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "pixijs-rendering",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/pixijs-rendering",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "threejs-gltf-loading",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-gltf-loading",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "threejs-materials-lighting",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-materials-lighting",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "threejs-scene-setup",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/threejs-scene-setup",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "web-game-playtest",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/web-engines/web-game-playtest",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-docs",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-docs",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-jam",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-jam",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "game-loop",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/game-loop",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "itch-publish",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/itch-publish",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "prototype-fast",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/prototype-fast",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
+    },
+    {
+      "name": "steam-publish",
+      "location": "third_party/gamedev-skills-awesome-gamedev-agent-skills/skills/workflows/steam-publish",
+      "origin": "source:gamedev-skills-awesome-gamedev-agent-skills",
+      "agents": [
+        "codex",
+        "claude"
+      ],
+      "packs": [
+        "gamedev"
+      ],
+      "policies": [
+        "standard"
+      ],
+      "include": {
+        "LICENSE": "third_party/gamedev-skills-awesome-gamedev-agent-skills/LICENSE"
+      }
     }
   ]
 }

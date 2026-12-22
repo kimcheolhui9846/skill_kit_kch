@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "name": "desktop",
+  "kind": "pack",
+  "description": "Opt-in desktop observation skill (standard policy only, never restricted): Valen-Team/open-skydive explains setting up its local MCP server for screen observation and approval-gated desktop actions. The server itself is not installed.",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "policy": null,
+  "skills": {
+    "shared": []
+  },
+  "required_skills": {
+    "shared": []
+  },
+  "mcp": {
+    "shared": []
+  },
+  "tools": [],
+  "checks": []
+}

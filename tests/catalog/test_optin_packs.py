@@ -1,4 +1,5 @@
-"""Opt-in packs vendored with `kit source add` (2026-11-08): standard policy only, never default.
+"""Opt-in packs vendored with `kit source add` (2026-11-08, 2026-12-22): standard policy only,
+never default.
 
 Each pack installs exactly its own skills on top of core; no profile and no restricted install
 ever carries them; every vendored file still matches sources.lock.json.
@@ -61,6 +62,120 @@ PACKS = {
     ],
     "planning-extras": ["domain-modeling", "handoff", "to-spec"],
     "skill-tooling": ["skill-inspector", "skillevaluator"],
+    # 2026-12-22: academic papers, game development and desktop observation
+    "paper": [
+        "bestpaper-writing",
+        "compare-research-methods",
+        "decompose-review-modules",
+        "locate-review-research-gap",
+        "map-literature-contradictions",
+        "nature-citation",
+        "nature-data",
+        "nature-experiment-log",
+        "nature-literature-pipeline",
+        "nature-paper-xray",
+        "nature-paper2ppt",
+        "nature-paper2word",
+        "nature-polishing",
+        "nature-reader",
+        "nature-ref-verifier",
+        "nature-response",
+        "nature-reviewer",
+        "nature-rockmech",
+        "nature-shared",
+        "nature-social-science",
+        "nature-statistics",
+        "nature-writing",
+        "refine-literature-question",
+    ],
+    "gamedev": [
+        "ai-behavior-trees-utility-ai",
+        "audio-design",
+        "bevy-ecs",
+        "camera-systems",
+        "card-game",
+        "create-game-assets",
+        "defold-core",
+        "dialogue-systems",
+        "ebitengine-game",
+        "fps-shooter",
+        "game-ai",
+        "game-docs",
+        "game-engagement-ideas",
+        "game-feel",
+        "game-jam",
+        "game-loop",
+        "game-ui-ux",
+        "game-visuals",
+        "godot-2d-movement",
+        "godot-3d-essentials",
+        "godot-animation",
+        "godot-audio",
+        "godot-csharp",
+        "godot-export",
+        "godot-gdscript",
+        "godot-gdscript-headless-testing",
+        "godot-multiplayer",
+        "godot-nodes-scenes",
+        "godot-physics",
+        "godot-resources",
+        "godot-shaders",
+        "godot-signals-groups",
+        "godot-tilemap",
+        "godot-ui-control",
+        "input-systems",
+        "itch-publish",
+        "level-design",
+        "love2d-core",
+        "performance-optimization",
+        "phaser-arcade-physics",
+        "phaser-core",
+        "physics-tuning",
+        "pixijs-rendering",
+        "platformer",
+        "procedural-gen",
+        "prototype-fast",
+        "puzzle",
+        "pygame-core",
+        "roblox-characters",
+        "roblox-datastores",
+        "roblox-luau",
+        "roblox-networking",
+        "roblox-physics",
+        "roblox-simulator-economy",
+        "roblox-studio-workflow",
+        "roblox-ui",
+        "roguelike",
+        "rpg",
+        "save-systems",
+        "shader-programming",
+        "steam-publish",
+        "survival-crafting",
+        "threejs-gltf-loading",
+        "threejs-materials-lighting",
+        "threejs-scene-setup",
+        "tower-defense",
+        "unity-animation",
+        "unity-build-pipeline",
+        "unity-build-size",
+        "unity-csharp-scripting",
+        "unity-input-system",
+        "unity-navmesh",
+        "unity-physics",
+        "unity-scriptableobjects",
+        "unity-tilemap-2d",
+        "unreal-behavior-trees",
+        "unreal-blueprints",
+        "unreal-cpp-gameplay",
+        "unreal-enhanced-input",
+        "unreal-niagara",
+        "unreal-packaging",
+        "visual-novel",
+        "web-game-assets",
+        "web-game-performance",
+        "web-game-playtest",
+    ],
+    "desktop": ["open-skydive"],
 }
 NEW = sorted({name for names in PACKS.values() for name in names})
 ROOTS = (".agents/skills", ".claude/skills")
@@ -146,8 +261,9 @@ def test_vendored_files_match_the_lock(kit_root):
             by_pack.setdefault(pack, []).append(entry)
     for pack in PACKS:
         entries = by_pack[pack]
-        # skill-tooling takes one skill from each of two NVIDIA repositories
-        assert len(entries) == (2 if pack == "skill-tooling" else 1), pack
+        # skill-tooling takes one skill from each of two NVIDIA repositories; paper takes three
+        # repositories and gamedev two (2026-12-22)
+        assert len(entries) == {"skill-tooling": 2, "paper": 3, "gamedev": 2}.get(pack, 1), pack
         for entry in entries:
             assert entry["risk"] in ("low", "medium")
             assert entry["added_by"] == "source add"
@@ -155,3 +271,17 @@ def test_vendored_files_match_the_lock(kit_root):
             assert len(entry["commit"]) == 40
             for rel in entry["files"]:
                 assert (kit_root / rel).is_file(), rel
+
+
+def test_adding_packs_to_an_installed_project_only_adds_their_skills(kit_root, workspace):
+    """The README line: re-running install with the new packs keeps what is there, adds the rest."""
+    first = install(kit_root, workspace, "core,hitl")  # the default install
+    before = {
+        p: p.read_bytes() for root in ROOTS for p in (workspace / root).rglob("*") if p.is_file()
+    }
+    after = install(kit_root, workspace, "core,hitl,paper,gamedev")
+    assert sorted(set(after) - set(first)) == sorted(PACKS["paper"] + PACKS["gamedev"])
+    for path, data in before.items():
+        assert path.read_bytes() == data, path  # nothing already installed is rewritten
+    again = install(kit_root, workspace, "core,hitl,paper,gamedev")
+    assert again == after

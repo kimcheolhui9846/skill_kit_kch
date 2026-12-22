@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pytest
 
-from kit import catalog, commands, sources
+from kit import catalog, commands, source_add, sources
 from kit.model import EXIT_BLOCKED, EXIT_READY
 from kit.skill_check import check
 from kit.sources import LockError
@@ -73,7 +73,7 @@ def test_every_vendored_source_has_license_and_notice(kit_root):
         if source.integration != "referenced":  # referenced: nothing copied (P4-T5 mcp/plugin)
             assert (kit_root / source.license_file).is_file(), source.id
         assert source.origin in notices and source.commit in notices, source.id
-        assert source.license in ("MIT", "Apache-2.0"), source.id  # allowed licenses only
+        assert source.license in source_add.ALLOWED, source.id  # the D-09 copy list only
     folders = {p.name for p in (kit_root / "third_party").iterdir()}
     licensed = {s.license_file.split("/")[1] for s in lock.values() if s.license_file}
     assert folders <= licensed

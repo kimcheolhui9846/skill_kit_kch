@@ -32,3 +32,14 @@
 - README 표의 16개 이름을 MCP 카탈로그, 수동 가이드, 사용자 설정 목록과 대조했다. 임시 프로젝트에 키트로 지원하는 서버 7개를 모두 등록하고 Codex·Claude 설정의 실행 명령과 고정 버전 인수를 확인했다. 수동 가이드 4개에서도 각각 등록 명령이 출력됐다.
 - 새 문서 예제가 실행 기록에 없어 기존 검사가 실패하는 것을 확인한 뒤 검증 실행기에 추가했다. Windows의 기본 `bash`가 WSL을 가리켜 기존 셸 예제가 종료 코드 127을 반환했고, Git Bash를 선택해 다시 실행한 문서 명령 98개는 모두 예상 종료 코드와 일치했다. Ruff 검사와 형식 검사도 통과했다.
 - 검증은 오프라인 등록과 설정 확인까지 수행했다. 외부 모델 검토, 실제 MCP 서버 연결과 OAuth 로그인은 실행하지 않았다.
+
+## 후속 작업 · 학술 논문·게임 개발 스킬 팩 (2026-12-22)
+
+- 브랜치 `feat/paper-gamedev-packs`. 사용자가 GitHub 저장소 12개를 주고 중복은 비교해 더 나은 것만 남기고, 한 줄 설치로 새 스킬만 더하도록 요청했다. 모든 추가는 `kit source add`로 했다(손 복사 없음).
+- 추가: `paper` 팩 23개(nature-skills 17, bestpaper-writing, xingtaxueshu 문헌 리뷰 5), `gamedev` 팩 85개(awesome-gamedev 82, Playgama의 web-game-assets·web-game-performance·game-engagement-ideas), `desktop` 팩 1개(open-skydive). 모두 standard 정책 전용이고 기존 프로필에는 들어가지 않는다.
+- 비교 후 제외: Master-cai(nature-writing·bestpaper와 같은 역할), WenyuChiou(리뷰는 nature-reviewer 채택, 집필 스킬은 PNG로 BLOCK), saidsurucu(검색 스크립트 50개가 복사되지 않음), claude-code-game-studios(자체 에이전트 49개·hook에 의존, help·start·code-review 등 이름 충돌), godogen(스크립트 누락·유료 API, awesome과 중복), awesome의 `router`(일반 이름이 기존 문서 단어와 충돌).
+- 키트 검사로 제외: nature-figure(33 MiB), nature-downloader·nature-image2ppt(라이선스가 달라 한 출처로 묶을 수 없음), nature-academic-search·paper-card·paper-to-patent·paper-trans·proposal-writer(깨진 링크·스킬 밖 링크·이름 불일치·이미지 BLOCK), Playgama 영상(이미지 BLOCK)·metrics(Playgama 전용), Imbad0202(CC BY-NC라 복사 불가).
+- README 2절에 `install --agent both --profile core,hitl,paper,gamedev` 한 줄을 넣었다. 임시 프로젝트에서 기본 설치 18개 → 126개, 재실행 READY, verify READY. 기존 파일이 바이트 단위로 그대로인지는 `test_adding_packs_to_an_installed_project_only_adds_their_skills`가 확인한다.
+- Windows 경로: 새 vendored 파일 중 가장 긴 경로는 168자(이전 125자), 설치 후 가장 긴 상대 경로는 139자다. 키트를 깊은 pytest 임시 폴더에 복사하던 픽스처 2곳을 짧은 임시 폴더로 바꿨고, README에 부모 폴더 70자 이내 안내를 넣었다. 긴 경로 지원이 꺼진 PC에서 키트를 깊은 폴더에 받으면 checkout이 실패할 수 있다.
+- 테스트 갱신: 새 팩 목록, 카탈로그 검사 수(82 → 191)와 Codex 전용 파일 경고 37개, 라이선스 검사를 `source_add.ALLOWED`(CC-BY-4.0 포함)에 맞춤, frontmatter 회귀 검사를 고정 숫자 대신 "거부는 여러 줄 값뿐" 조건으로 바꿈.
+- 외부 모델 검토는 수행하지 않았다. 커밋하지 않았다.

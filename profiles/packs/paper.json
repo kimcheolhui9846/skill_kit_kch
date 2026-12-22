@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "name": "paper",
+  "kind": "pack",
+  "description": "Opt-in academic paper skills (standard policy only, never restricted): 17 Apache-2.0 skills from Yuan1z0825/nature-skills (writing, polishing, reviewer, response, citation, ref-verifier, statistics, data, reader, paper-xray, paper2ppt, paper2word, experiment-log, literature-pipeline, social-science, rockmech, shared), bestpaper-writing from gulucaptain/Best-Paper-Writing-Skill (CC-BY-4.0), and five stage skills from xingtaxueshu/literature-review-skills. Left out: nature-figure (33 MiB), nature-downloader and nature-image2ppt (separate license), and nature-academic-search, nature-paper-card, nature-paper-to-patent, nature-paper-trans, nature-proposal-writer (failed the kit's link, name or binary checks). Overlapping repositories (Master-cai, WenyuChiou, saidsurucu) were compared and not added; Imbad0202 is non-commercial and not copied.",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "policy": null,
+  "skills": {
+    "shared": []
+  },
+  "required_skills": {
+    "shared": []
+  },
+  "mcp": {
+    "shared": []
+  },
+  "tools": [],
+  "checks": []
+}
