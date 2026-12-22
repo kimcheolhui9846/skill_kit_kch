@@ -1,0 +1,22 @@
+{
+  "schema": 2,
+  "name": "gamedev",
+  "kind": "pack",
+  "description": "Opt-in game development skills (standard policy only, never restricted): gamedev-skills/awesome-gamedev-agent-skills (engines, genres, disciplines, workflows) and three engine-neutral Playgama/gamedev-skills skills (web-game-assets, web-game-performance, game-engagement-ideas). claude-code-game-studios and godogen were compared and not added.",
+  "agents": [
+    "codex",
+    "claude"
+  ],
+  "policy": null,
+  "skills": {
+    "shared": []
+  },
+  "required_skills": {
+    "shared": []
+  },
+  "mcp": {
+    "shared": []
+  },
+  "tools": [],
+  "checks": []
+}
